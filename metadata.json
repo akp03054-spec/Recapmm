@@ -1,0 +1,5 @@
+{
+  "name": "Video Recap AI",
+  "description": "Upload a video to automatically generate a Myanmar recap script, voiceover, and apply cinematic effects.",
+  "requestFramePermissions": []
+}
